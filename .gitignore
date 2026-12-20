@@ -1,0 +1,34 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+# Recordings and private participant data
+data/*
+!data/README.md
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.flac
+*.aac
+*.webm
+*.mp4
+*.wma
+*.aiff
+consent/
+# Model weights and caches
+models/*
+!models/README.md
+*.pt
+*.pth
+*.safetensors
+*.joblib
+*.pkl
+*.onnx
+*.bin
+.cache/
