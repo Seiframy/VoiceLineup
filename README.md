@@ -1,25 +1,46 @@
 # VoiceLineup
 
-Speaker recognition course project: identify **who** is speaking from an audio clip.
+**Every voice has an identity.**
+
+A six-person Voice Recognition & NLP course project. Humans compete against AI to identify **who** is speaking, not what was said.
+
+## Plan
+
+Build a premium desktop-first React website with a black/violet theme, then connect a simple Python/FastAPI speaker recognition backend. Egyptian Arabic audio; English interface. Frontend work starts now; data collection awaits the team's agreement.
+
+- [Project requirements](docs/PROJECT_PLAN.md)
+- [GitHub issue backlog](https://github.com/Seiframy/VoiceLineup/issues)
+- [Agent rules](AGENTS.md)
+- [Development skills](docs/SKILLS.md)
 
 ## Roadmap
 
-- [ ] 1. Collect consented recordings from 8–10 known speakers and 2 extra unseen speakers; use two different recording days.
-- [ ] 2. Prepare mono 16 kHz audio and 1-, 3-, and 5-second clips.
-- [ ] 3. Extract MFCC statistics.
-- [ ] 4. Compare dummy baseline, SVM, and Random Forest.
-- [ ] 5. Extract pretrained wav2vec2 embeddings and train Logistic Regression.
-- [ ] 6. Compare random and session-held-out splits; analyze clip length, errors, and unknown-speaker rejection.
-- [ ] 7. Build a simple live humans-vs-model demo using 10 new clips.
-- [ ] 8. Finish results table, PDF report, and Moodle submission.
+- [ ] [01 · Build premium desktop landing page](https://github.com/Seiframy/VoiceLineup/issues/1)
+- [ ] [02 · Build untimed single-player Human vs AI game](https://github.com/Seiframy/VoiceLineup/issues/2)
+- [ ] [03 · Build remaining website pages and results dashboard](https://github.com/Seiframy/VoiceLineup/issues/3)
+- [ ] [04 · Agree recording protocol and collect consented Egyptian Arabic data](https://github.com/Seiframy/VoiceLineup/issues/4)
+- [ ] [05 · Prepare audio and fair datasets](https://github.com/Seiframy/VoiceLineup/issues/5)
+- [ ] [06 · Extract MFCC features and train classic models](https://github.com/Seiframy/VoiceLineup/issues/6)
+- [ ] [07 · Compare pretrained wav2vec2 embeddings + Logistic Regression](https://github.com/Seiframy/VoiceLineup/issues/7)
+- [ ] [08 · Evaluate clip lengths, session gap and unknown speakers](https://github.com/Seiframy/VoiceLineup/issues/8)
+- [ ] [09 · Integrate FastAPI with trained models](https://github.com/Seiframy/VoiceLineup/issues/9)
+- [ ] [10 · Add live microphone recognition](https://github.com/Seiframy/VoiceLineup/issues/10)
+- [ ] [11 · Add optional timer and speed-based scoring](https://github.com/Seiframy/VoiceLineup/issues/11)
+- [ ] [12 · Add multiplayer, then enable both game modes](https://github.com/Seiframy/VoiceLineup/issues/12)
+- [ ] [13 · Deploy website and prepare local fallback](https://github.com/Seiframy/VoiceLineup/issues/13)
+- [ ] [14 · Final report, demo and Moodle submission](https://github.com/Seiframy/VoiceLineup/issues/14)
 
-## Data privacy
+## Structure
 
-Use written consent, anonymous speaker IDs, and local storage. Never commit recordings,
-consent documents, speaker names, or personal data. Delete recordings after grading.
-Keep large model weights outside the repository.
+- `frontend/` — React application (planned)
+- `backend/` — FastAPI inference service (planned)
+- `notebooks/` — reproducible ML experiments
+- `data/`, `models/` — local-only data and model weights
+- `results/`, `report/` — anonymized evaluations and report
+- `docs/` — project decisions and workflow
+- `app/` — original placeholder; new UI lives in frontend/
 
-## Working approach
+## Privacy and scientific integrity
 
-Complete and test one notebook at a time before continuing. Choose thresholds using
-validation data and keep the final test data separate. Keep training runs under one hour.
+Never commit recordings, consent documents, identities, secrets, or model weights. Use written consent and anonymous speaker IDs. Keep raw audio off shared drives and delete it after grading. Keep the final test set untouched until evaluation; label simulated results and never present them as measured accuracy.
+
