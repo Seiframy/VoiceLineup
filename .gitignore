@@ -32,3 +32,11 @@ models/*
 *.onnx
 *.bin
 .cache/
+
+# Frontend build artifacts
+node_modules/
+dist/
+.next/
+.vercel/
+*.log
+coverage/
